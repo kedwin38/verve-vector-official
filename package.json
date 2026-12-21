@@ -32,6 +32,7 @@
   },
   "devDependencies": {
     "@vitejs/plugin-rsc": "^0.5.37",
+    "@vitejs/plugin-react": "^6.0.0",
     "@tailwindcss/turbopack": "4.3.3",
     "@types/node": "^20",
     "@types/react": "^19",
