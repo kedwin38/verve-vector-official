@@ -110,7 +110,7 @@ export function PaymentLifecycle({ className }: PaymentLifecycleProps) {
                         <span className="px-3 py-1 text-sm font-semibold bg-orange/10 text-orange rounded-full">
                           {stage.percentage}
                         </span>
-                      </h3>
+                      </div>
                       <p className="text-text-secondary mb-4">{stage.description}</p>
                       <p className="text-sm text-text-secondary bg-light-bg p-3 rounded-lg">
                         <strong className="text-charcoal">Details:</strong> {stage.details}
