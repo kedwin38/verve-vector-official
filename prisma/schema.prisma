@@ -1,0 +1,75 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+model AdminUser {
+  id           String   @id @default(cuid())
+  name         String
+  email        String   @unique
+  passwordHash String
+  role         String   @default("admin")
+  createdAt    DateTime @default(now())
+  updatedAt    DateTime @updatedAt
+
+  @@map("admin_users")
+}
+
+model ProjectEnquiry {
+  id              String   @id @default(cuid())
+  referenceNumber String   @unique @default(cuid())
+  fullName        String
+  email           String
+  phone           String?
+  organisation    String?
+  service         String?
+  industry        String?
+  budgetRange     String?
+  description     String
+  status          String   @default("new")
+  createdAt       DateTime @default(now())
+  updatedAt       DateTime @updatedAt
+
+  @@index([status])
+  @@index([createdAt])
+  @@map("project_enquiries")
+}
+
+model PortfolioProject {
+  id                 String   @id @default(cuid())
+  title              String
+  slug               String   @unique
+  description        String
+  industry           String
+  technologies       String[]
+  images             String[]
+  keyCapabilities    String[]
+  category           String
+  publicationStatus  String   @default("draft")
+  createdAt          DateTime @default(now())
+  updatedAt          DateTime @updatedAt
+
+  @@map("portfolio_projects")
+}
+
+model InsightArticle {
+  id                String   @id @default(cuid())
+  title             String
+  slug              String   @unique
+  excerpt           String
+  content           String   @db.Text
+  category          String
+  coverImage        String?
+  publicationStatus String   @default("draft")
+  publishedAt       DateTime?
+  createdAt         DateTime @default(now())
+  updatedAt         DateTime @updatedAt
+
+  @@index([category])
+  @@index([publicationStatus])
+  @@map("insight_articles")
+}
