@@ -47,7 +47,7 @@ export default function FinancialTechnologyPage() {
           <h2 className="text-2xl sm:text-3xl font-bold text-charcoal mb-6">Our Solution</h2>
           <div className="prose text-text-secondary space-y-4 mb-8">
             <p>We build financial technology that balances innovation with compliance. Event-driven architectures for real-time processing. Immutable ledgers for auditability. API-first design for ecosystem participation.</p>
-            <p>Whether you're a bank modernising core systems, a fintech scaling payment infrastructure, or a regulator building oversight tools — we understand the constraints and the possibilities.</p>
+            <p>Whether you&apos;re a bank modernising core systems, a fintech scaling payment infrastructure, or a regulator building oversight tools — we understand the constraints and the possibilities.</p>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-12">
@@ -67,7 +67,7 @@ export default function FinancialTechnologyPage() {
       <section className="section bg-navy text-white">
         <div className="container text-center">
           <h2 className="text-2xl sm:text-3xl font-bold mb-4">Modernise Your Financial Infrastructure</h2>
-          <p className="text-gray-300 mb-8 max-w-2xl mx-auto">Let's discuss how secure, compliant technology can accelerate your financial services.</p>
+          <p className="text-gray-300 mb-8 max-w-2xl mx-auto">Let&apos;s discuss how secure, compliant technology can accelerate your financial services.</p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button variant="accent" size="lg" rightIcon={<ArrowRight className="w-5 h-5" />} asChild>
               <Link href="/contact">Start a Project</Link>

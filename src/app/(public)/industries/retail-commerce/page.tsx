@@ -133,7 +133,7 @@ export default function RetailCommercePage() {
               Our Architectural Approach
             </h2>
             <p className="text-lg text-text-secondary">
-              We don't just build features — we architect for the long term.
+              We don&apos;t just build features — we architect for the long term.
             </p>
           </header>
 
@@ -160,7 +160,7 @@ export default function RetailCommercePage() {
         <div className="container text-center">
           <h2 className="text-2xl sm:text-3xl font-bold mb-4">Ready to Modernise Your Retail Operations?</h2>
           <p className="text-gray-300 mb-8 max-w-2xl mx-auto">
-            Let's discuss how connected retail technology can unify your operations and drive growth.
+            Let&apos;s discuss how connected retail technology can unify your operations and drive growth.
           </p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button variant="accent" size="lg" rightIcon={<ArrowRight className="w-5 h-5" />} asChild>

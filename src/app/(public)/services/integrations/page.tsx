@@ -67,7 +67,7 @@ export default function IntegrationsPage() {
       <section className="section bg-navy text-white">
         <div className="container text-center">
           <h2 className="text-2xl sm:text-3xl font-bold mb-4">Connect Your Technology Ecosystem</h2>
-          <p className="text-gray-300 mb-8 max-w-2xl mx-auto">Let's discuss how integration architecture can eliminate silos and unlock new capabilities.</p>
+          <p className="text-gray-300 mb-8 max-w-2xl mx-auto">Let&apos;s discuss how integration architecture can eliminate silos and unlock new capabilities.</p>
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
             <Button variant="accent" size="lg" rightIcon={<ArrowRight className="w-5 h-5" />} asChild>
               <Link href="/contact">Start a Project</Link>
