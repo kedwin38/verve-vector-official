@@ -14,6 +14,7 @@
   },
   "dependencies": {
     "@hookform/resolvers": "^5.2.2",
+    "@cloudflare/vite-plugin": "^2.2.1",
     "@prisma/client": "7.10.1",
     "bcryptjs": "^3.0.2",
     "clsx": "^2.1.1",
@@ -27,7 +28,9 @@
     "react-hook-form": "^7.68.0",
     "tailwind-merge": "^3.4.0",
     "vite": "^8.4.5",
-    "vinext": "^1.4.9",
+    "vinext": "^1.5.1",
+    "@vinext/cloudflare": "^1.5.1",
+    "cf": "^1.2.0",
     "zod": "^4.1.13"
   },
   "devDependencies": {
